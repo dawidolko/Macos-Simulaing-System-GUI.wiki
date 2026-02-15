@@ -68,17 +68,3 @@ npm run build
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
-
----
-
-📚 **Wiki Navigation**
-- [[Home](https://claude.ai/chat/Home)](Home)
-- [[Installation Guide](https://claude.ai/chat/Installation)](Installation)
-- [[Usage Examples](https://claude.ai/chat/Usage)](Usage)
-- [[API Documentation](https://claude.ai/chat/API)](API)
-- [[Contributing](https://claude.ai/chat/Contributing)](Contributing)
-- [[FAQ](https://claude.ai/chat/FAQ)](FAQ)
-
----
-
-Gotowe! Podaj kolejną nazwę repo 🚀

@@ -1,70 +1,50 @@
-# MacOS Simulation System GUI
+# macOS Desktop Portfolio
 
-[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/Macos-Simulaing-System-GUI/Build.yml?label=build&logo=github)](https://github.com/dawidolko/Macos-Simulaing-System-GUI/actions)
-[![License](https://img.shields.io/github/license/dawidolko/Macos-Simulaing-System-GUI)](https://github.com/dawidolko/Macos-Simulaing-System-GUI/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/dawidolko/Macos-Simulaing-System-GUI?style=social)](https://github.com/dawidolko/Macos-Simulaing-System-GUI/stargazers)
+A portfolio site that simulates a macOS desktop in the browser, built with React, TypeScript, Vite and UnoCSS. It starts with a boot and login screen, then shows a desktop with a menu bar, a magnifying dock, Launchpad, Spotlight, a Control Center and draggable, resizable windows. Some windows are real tools, such as a Milkdown markdown editor and a webcam view.
 
-## Overview
+It is not affiliated with Apple.
 
-A fully customizable portfolio website that recreates the macOS desktop experience entirely in the browser. Built with React and JavaScript, this single-page application simulates a complete operating system interface with draggable windows, dock, menu bar, themed applications, wallpapers, and more.
+**Live demo:** https://macos.dawidolko.pl
 
-### Key Features
+## Credits
 
-- 🍎 **Authentic macOS UI** - Pixel-perfect desktop experience
-- 📱 **Responsive Design** - Works on desktop and mobile devices
-- 🎨 **Customizable Themes** - Change wallpapers and color schemes
-- 🪟 **Draggable Windows** - Fully interactive window management
-- 📂 **Built-in Applications** - Finder, Safari, Terminal, and more
-- 🔐 **Lock Screen** - Authentic login experience
-- 📋 **Context Menus** - Right-click functionality
-- ⚙️ **Settings Panel** - Customize your experience
-- 🌐 **PWA Support** - Install as a progressive web app
+This repository is an adaptation of [playground-macos](https://github.com/Renovamen/playground-macos) by Xiaohan Zou ([Renovamen](https://github.com/Renovamen)), released under the MIT licence. The [LICENSE](https://github.com/dawidolko/Macos-Simulaing-System-GUI/blob/main/LICENSE) keeps both notices (Copyright (c) 2021 Xiaoha Zou (@Renovamen), Copyright (c) 2024 dawidolko). The package is still named `playground-macos` in `package.json`.
 
-## Technology Stack
+According to [`CREDITS.md`](https://github.com/dawidolko/Macos-Simulaing-System-GUI/blob/main/CREDITS.md), Dawid Olko adapted the content, styling and applications. The files also show his own profile (`src/configs/user.ts`, `markdown/`), new CC0 wallpapers and music, an accessibility panel and SEO files (`sitemap.xml`, `robots.txt`, JSON-LD in `index.html`).
 
-- **React** - Frontend framework
-- **JavaScript** - Core programming language
-- **CSS3** - Styling and animations
-- **HTML5** - Markup structure
-- **PWA** - Progressive Web App capabilities
+## Features
 
-## Project Structure
+- Boot, login (optional password from `src/configs/user.ts`), sleep, restart and shut down
+- Menu bar with Apple menu, Wi-Fi, battery (Battery Status API) and Control Center (Wi-Fi, Bluetooth, AirDrop, dark mode, full screen, brightness, volume, music player)
+- Dock with magnification (Framer Motion) and Launchpad
+- Spotlight search over the apps
+- Draggable, resizable windows (`react-rnd`)
+- Apps: Bear (markdown notes), Typora (Milkdown editor), Safari, VSCode, FaceTime (`react-webcam`), Terminal, and a GitHub link
+- Day and night wallpapers that switch with dark mode
 
-```
-Macos-Simulaing-System-GUI/
-├── src/
-│   ├── components/
-│   ├── apps/
-│   ├── styles/
-│   └── assets/
-├── public/
-└── README.md
-```
+## Tech stack
 
-## Quick Start
+From [`package.json`](https://github.com/dawidolko/Macos-Simulaing-System-GUI/blob/main/package.json):
 
-```bash
-# Clone repository
-git clone https://github.com/dawidolko/Macos-Simulaing-System-GUI.git
+| Area | Packages |
+| --- | --- |
+| Framework | React 18, TypeScript 5, Vite 5 |
+| State | Zustand 4 |
+| Styling | UnoCSS, `@unocss/reset`, Iconify icons |
+| Animation | Framer Motion 11, `@rooks/use-raf` |
+| Windows | `react-rnd` |
+| Editors / content | Milkdown 7 (CommonMark, GFM, history, listener), `react-markdown`, remark-gfm, remark-math, rehype-katex, KaTeX, `react-syntax-highlighter` |
+| Other | `date-fns` 3, `react-webcam`, `react-rangeslider` |
+| Tooling | ESLint 8, Prettier 3, husky 9, lint-staged, `unplugin-auto-import`, pnpm 8 |
 
-# Navigate to project
-cd Macos-Simulaing-System-GUI
+## Related projects
 
-# Install dependencies
-npm install
+Four desktop-simulator portfolios share this idea: [Windows](https://github.com/dawidolko/Windows-Simulaing-System-GUI), [Ubuntu](https://github.com/dawidolko/Ubuntu-Simulaing-System-GUI), macOS (this repo) and [Deepin Linux](https://github.com/dawidolko/Linux-Simulaing-System-GUI).
 
-# Run development server
-npm start
+## Pages
 
-# Build for production
-npm run build
-```
-
-## Author
-
-**Dawid Olko**
-- GitHub: https://github.com/dawidolko
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+- [[Getting Started|Getting-Started]]
+- [[Architecture]]
+- [[Deployment]]
+- [[FAQ]]
+- [[Support]]

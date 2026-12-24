@@ -10,7 +10,7 @@ The workflow sets `NODE_VERSION: 16`, but the project uses Vite 5, which needs N
 
 ### Does dark mode follow my system setting?
 
-No. The README says it does, but the `dark` flag in `src/stores/slices/system.ts` starts as `false` and changes only through the Control Center toggle. Dark mode also switches the wallpaper to the night version.
+No. The `dark` flag in `src/stores/slices/system.ts` starts as `false` and changes only through the Control Center toggle. Dark mode also switches the wallpaper to the night version.
 
 ### Is there a login password?
 

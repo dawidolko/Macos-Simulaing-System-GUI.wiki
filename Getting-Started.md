@@ -28,6 +28,8 @@ pnpm lint     # eslint --ext .js,.ts,.tsx ./
 
 (`npm run <script>` works the same way.) There is no test script.
 
+<img src="https://raw.githubusercontent.com/dawidolko/Macos-Simulaing-System-GUI/main/docs/readme/mobile.webp" alt="macOS Desktop Portfolio on a phone" width="300">
+
 ## Pre-commit hook
 
 `.husky/pre-commit` runs `pnpm lint-staged`, which runs `eslint --fix` on staged `.js/.ts/.tsx` files and `sort-package-json` on `package.json`.

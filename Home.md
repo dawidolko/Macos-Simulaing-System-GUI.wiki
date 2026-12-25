@@ -1,5 +1,7 @@
 # macOS Desktop Portfolio
 
+![macOS Desktop Portfolio: a picture of the project above a band with its logo, its name and macos.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Macos-Simulaing-System-GUI/images/banner.jpg)
+
 A portfolio site that simulates a macOS desktop in the browser, built with React, TypeScript, Vite and UnoCSS. It starts with a boot and login screen, then shows a desktop with a menu bar, a magnifying dock, Launchpad, Spotlight, a Control Center and draggable, resizable windows. Some windows are real tools, such as a Milkdown markdown editor and a webcam view.
 
 It is not affiliated with Apple.
@@ -21,6 +23,8 @@ According to [`CREDITS.md`](https://github.com/dawidolko/Macos-Simulaing-System-
 - Draggable, resizable windows (`react-rnd`)
 - Apps: Bear (markdown notes), Typora (Milkdown editor), Safari, VSCode, FaceTime (`react-webcam`), Terminal, and a GitHub link
 - Day and night wallpapers that switch with dark mode
+
+![macOS Desktop Portfolio on a desktop screen](https://raw.githubusercontent.com/dawidolko/Macos-Simulaing-System-GUI/main/docs/readme/desktop.webp)
 
 ## Tech stack
 
